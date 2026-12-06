@@ -103,6 +103,14 @@ See [`data/README.md`](data/README.md) for the column list and file requirements
 
 **[▶ Open the live app](https://sales-analytics-geir5klxkmaf5nsqzvrrfc.streamlit.app/)**
 
+**Overview:** KPIs, revenue trend with forecast, and ranked insights
+
+![App overview](images/app_overview.png)
+
+**Customers:** RFM map and segments with what to do for each
+
+![App customer segments](images/app_customers.png)
+
 The Streamlit app (`app.py`) lets a manager:
 - **Upload or paste** sales data and confirm or fix the automatic column mapping.
 - **Filter** by period (all time, last 12/6/3 months, year to date), category, region and channel.
@@ -157,7 +165,7 @@ Sales-Analytics/
 │   └── theme.py                  #   light/dark palette and CSS
 ├── data/                         # sample dataset
 ├── assets/                       # app icon
-├── images/                       # README charts
+├── images/                       # README charts and app screenshots
 ├── scripts/make_readme_charts.py # rebuilds images/
 ├── requirements.txt
 ├── requirements-dev.txt
