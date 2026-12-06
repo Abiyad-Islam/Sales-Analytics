@@ -28,9 +28,9 @@ def _base(fig: go.Figure, p: Palette, height: int = 300, legend: bool = False) -
         bargap=0.34,
         barcornerradius=3,
     )
-    fig.update_xaxes(showgrid=False, zeroline=False, linecolor=p.line_strong, ticks="",
+    fig.update_xaxes(showgrid=False, zeroline=False, linecolor=p.line_strong, ticks="", automargin=True,
                      tickfont=dict(family=FONT_MONO, size=10.5, color=p.fg3), fixedrange=True)
-    fig.update_yaxes(gridcolor=p.line, zeroline=True, zerolinecolor=p.line_strong, zerolinewidth=1, ticks="",
+    fig.update_yaxes(gridcolor=p.line, zeroline=True, zerolinecolor=p.line_strong, zerolinewidth=1, ticks="", automargin=True,
                      tickfont=dict(family=FONT_MONO, size=10.5, color=p.fg3), fixedrange=True)
     return fig
 
