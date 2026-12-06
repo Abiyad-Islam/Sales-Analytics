@@ -1,7 +1,7 @@
 # 📊 Sales Analytics: Revenue Lens Dashboard
 
+[![Live App](https://img.shields.io/badge/Live%20App-Open%20in%20Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://sales-analytics-geir5klxkmaf5nsqzvrrfc.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-Analysis-150458?logo=pandas&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-Charts-3F4F75?logo=plotly&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
@@ -13,7 +13,7 @@ An interactive Streamlit dashboard that turns a raw sales export into KPIs, a re
 > ### 🎯 The bottom line
 > Upload any CSV, Excel or JSON sales file and the app detects the columns, cleans the data and writes a **ranked list of plain-English insights** (16 on the sample data). On the sample data it finds that **101 once-regular customers** (worth **$524K** in past revenue) have gone quiet for about 69 days, and that the **At risk** and **Can't lose them** segments together hold **34% of revenue**, making a win-back campaign the top priority.
 >
-> 👉 Run it locally with `streamlit run app.py` (see [How to run](#️-how-to-run)).
+> 👉 **[Try the live app](https://sales-analytics-geir5klxkmaf5nsqzvrrfc.streamlit.app/)**: explore the sample data or upload your own sales file.
 
 ---
 
@@ -101,6 +101,8 @@ See [`data/README.md`](data/README.md) for the column list and file requirements
 
 ## 🖥 Interactive app
 
+**[▶ Open the live app](https://sales-analytics-geir5klxkmaf5nsqzvrrfc.streamlit.app/)**
+
 The Streamlit app (`app.py`) lets a manager:
 - **Upload or paste** sales data and confirm or fix the automatic column mapping.
 - **Filter** by period (all time, last 12/6/3 months, year to date), category, region and channel.
@@ -110,6 +112,8 @@ The Streamlit app (`app.py`) lets a manager:
 - **Timing:** daily sales with anomalies, weekday, month-of-year and hour-of-day patterns.
 - **Data:** the cleaned records and loading notes.
 - **Download** a plain-text briefing of every insight.
+
+You can also run it locally with `streamlit run app.py` (see below).
 
 ## ▶️ How to run
 
